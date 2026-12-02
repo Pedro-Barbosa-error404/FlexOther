@@ -28,7 +28,7 @@ img {
 /*Superinfo*/
 
 .superinfo-bg {
-    background: #122ab2;
+    background: #1C91CF;
     color: white;
 }
 
@@ -52,7 +52,7 @@ img {
 /*Menu*/
 
 .menu-bg {
-    background: #2c70ff;
+    background: #57C3BC;
 }
 
 .menu {
@@ -165,15 +165,15 @@ img {
 }
 
 .purple {
-    border-top: 8px solid #ae81ff;
+    border-top: 8px solid #be8227;
 }
 
 .pink {
-    border-top: 8px solid #f9265e;
+    border-top: 8px solid #b80a0a;
 }
 
 .blue {
-    border-top: 8px solid #66d9eb;
+    border-top: 8px solid #075a07;
 }
 
 /*preco*/
@@ -236,7 +236,7 @@ img {
     display: block;
     width: 6px;
     height: 6px;
-    background: #2c70ff;
+    background: #57C3BC;
     border-radius: 50%;
 }
 
@@ -295,15 +295,15 @@ img {
 }
 
 .qualidade-item:nth-of-type(3n+1) h2::before {
-    background: #ae81ff;
+    background: #be8227;
 }
 
 .qualidade-item:nth-of-type(3n+2) h2::before {
-    background: #f9265e;
+    background: #b80a0a;
 }
 
 .qualidade-item:nth-of-type(3n+3) h2::before {
-    background: #66d9eb;
+    background: #075a07;
 }
 
 .qualidade-item p {
@@ -353,7 +353,7 @@ img {
     color: #7c7c7c;
     font-style: italic;
     font-family: "Nunito", Helvetica, Arial, sans-serif;
-    border: 4px solid #2c70ff;
+    border: 4px solid #57C3BC;
     background: transparent;
     padding: 10px;
     margin: 0px;
@@ -366,7 +366,7 @@ img {
     font-size: 2.25em;
     font-weight: bold;
     text-transform: uppercase;
-    background: #2c70ff;
+    background: #57C3BC;
     color: white;
     margin: 0px;
     cursor: pointer;
@@ -384,7 +384,7 @@ img {
 
 .footer {
     display: flex;
-    background: #2c70ff;
+    background: #57C3BC;
     height: 200px;
     align-items: center;
 }
